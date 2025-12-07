@@ -1,0 +1,3 @@
+loans:
+  message: "Loans Service - Dev Profile Loaded"
+  interest-rate: 5
